@@ -1,12 +1,13 @@
 # SMS Doorbell
 
-The script that powers our SMS doorbell allows us to share a number publicly, to which texting it will share the message in a Slack channel of our choice.
+The script that powers our SMS doorbell allows us to share a number publicly, to which texting it will share the message in a Slack channel of our choice. So if people are stuck outside an event, someone can see this in Slack and go rescue them :)
 
 As a bonus, since it has it's own low-cost number, it won't leave anyone's private phone number open to abuse. (If you'd like to be disappointed in humanity, leave a phone number with a female name posted on a  sign at street level 😬)
 
-## Setup
+Features:
+- Drops two separate messages in a private and public channel, separating the sharing of phone number (assumed to be private) and text message (assumed less private).
 
-### Voip.ms
+## Setup
 
 1. [**Register**](https://voip.ms/signup) an account with voip.ms
     - Account type shouldn't matter.
