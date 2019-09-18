@@ -5,7 +5,9 @@ The script that powers our SMS doorbell allows us to share a number publicly, to
 As a bonus, since it has it's own low-cost number, it won't leave anyone's private phone number open to abuse. (If you'd like to be disappointed in humanity, leave a phone number with a female name posted on a  sign at street level 😬)
 
 Features:
+- Share the text message and phone number in Slack.
 - Drops two separate messages in a private and public channel, separating the sharing of phone number (assumed to be private) and text message (assumed less private).
+- Encourages person responding to message to use reaction emoji to indicate they're on top of things.
 
 ## Setup
 
