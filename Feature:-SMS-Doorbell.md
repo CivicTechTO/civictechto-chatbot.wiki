@@ -1,0 +1,35 @@
+# SMS Doorbell
+
+The script that powers our SMS doorbell allows us to share a number publicly, to which texting it will share the message in a Slack channel of our choice.
+
+As a bonus, since it has it's own low-cost number, it won't leave anyone's private phone number open to abuse. (If you'd like to be disappointed in humanity, leave a phone number with a female name posted on a  sign at street level 😬)
+
+## Setup
+
+### Voip.ms
+
+1. [**Register**](https://voip.ms/signup) an account with voip.ms
+    - Account type shouldn't matter.
+2. **Order** a new number (called a "DID" in their system)
+    1. Select _DID Numbers > Orders DID(s)_
+    2. Choose the country you want a local number in.
+    3. Search for a number you like (can be blank).
+        - Use [PhoneSpell](https://phonespell.org/) to figure out neat patterns.
+        - **Important:** Only purchase a number with the little "mobile phone" icon next to it, as only these numbers support SMS.
+        - Rates are very cheap. Ex: Canadian numbers as low as $0.40 setup & $0.85/mo, with $0.009/min incoming
+            - Be sure to choose the "Per Minute Plan"
+            - Since we're only using free SMS, this is essentially USD$0.85 per month.
+    4. Complete and submit your order.
+        - DID POP: Choose a city geographically closest to you.
+        - Routing: `System > Hangup` recommended for our purposes.
+3. Configure your new number to send SMS data to your hubot.
+    1. _DID Numbers > Manage DID(s)_
+    2. Click the "edit" icon on the number.
+    3. Update settings and save
+        - Short Message Service (SMS): ☑️ enable
+        - SMS URL Callback: ☑️ enable and enter url for your hubot
+            - Format: `<HUBOT URL>/doorbell?to={TO}&from={FROM}&message={MESSAGE}&id={ID}&date={TIMESTAMP}`
+            - Example: `https://myhubot.herokuapp.com/doorbell?to={TO}&from={FROM}&message={MESSAGE}&id={ID}&date={TIMESTAMP}`
+4. Install and configure the hubot script in your hubot (see instructions in script file).
+
+Great! You're all done! Send a test message and confirm that it shows up in Slack!
