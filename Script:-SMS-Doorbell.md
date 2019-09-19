@@ -34,5 +34,9 @@ Features:
             - Format: `<HUBOT URL>/doorbell?to={TO}&from={FROM}&message={MESSAGE}&id={ID}&date={TIMESTAMP}`
             - Example: `https://myhubot.herokuapp.com/doorbell?to={TO}&from={FROM}&message={MESSAGE}&id={ID}&date={TIMESTAMP}`
 4. Install and configure the hubot script in your hubot (see instructions in script file).
+5. (Optional) Enable and configure Voip.ms API access
+    - This will allow your chatbot to text a response when a Slack team user adds a reaction emoji to the doorbell message.
+    - Follow [these instructions](https://voip.ms/m/apidocs.php).
+    - If using the default proxy url (rather than hosting your own), then the _Enabled IP Addresses_ will be: `175.230.252,54.173.229.200`
 
 Great! You're all done! Send a test message and confirm that it shows up in Slack!
