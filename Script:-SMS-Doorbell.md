@@ -30,7 +30,7 @@ Features:
     2. Click the "edit" icon on the number.
     3. Update settings and save
         - Short Message Service (SMS): ☑️ enable
-        - SMS URL Callback: ☑️ enable and enter url for your hubot
+        - SMS URL Callback: ☑️ enable and enter url for your hubot ℹ️ [voip.ms wiki](https://wiki.voip.ms/article/SMS#Configuring_the_SMS_service)
             - Format: `<HUBOT URL>/doorbell?to={TO}&from={FROM}&message={MESSAGE}&id={ID}&date={TIMESTAMP}`
             - Example: `https://myhubot.herokuapp.com/doorbell?to={TO}&from={FROM}&message={MESSAGE}&id={ID}&date={TIMESTAMP}`
 4. Install and configure the hubot script in your hubot (see instructions in script file).
