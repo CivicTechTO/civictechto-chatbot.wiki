@@ -1,4 +1,4 @@
-[`/scripts/sms-doorbell.coffee`](https://github.com/CivicTechTO/hubot-toby/blob/master/scripts/sms-doorbell.coffee)
+https://github.com/CivicTechTO/hubot-sms-doorbell/blob/master/src/sms-doorbell.coffee
 
 The script that powers our SMS doorbell allows us to share a number publicly, to which texting it will share the message in a Slack channel of our choice. So if people are stuck outside an event, someone can see this in Slack and go rescue them :)
 
